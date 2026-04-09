@@ -1,0 +1,27 @@
+{
+  "name": "my-assignment",
+  "version": "1.0.0",
+  "description": "```\r my-assignment/\r ├── public/\r │   └── fonts/             # Store 'Satoshi' font files here\r ├── src/\r │   ├── assets/            # Images, SVG icons, and global styles\r │   ├── components/        # Reusable UI components\r │   │   ├── common/        # Buttons, Inputs, Typography\r │   │   └── layout/        # Navbar, Footer, SectionWrapper\r │   ├── sections/          # Specific page sections\r │   │   ├── Hero.jsx\r │   │   ├── Services.jsx\r │   │   ├── Offerings.jsx\r │   │   ├── Testimonial.jsx\r │   │   └── Newsletter.jsx\r │   ├── App.jsx\r │   ├── main.jsx\r │   └── index.css          # Tailwind & Global styles\r ├── .dockerignore\r ├── .gitignore\r ├── Dockerfile\r ├── docker-compose.yml\r ├── package.json\r ├── tailwind.config.js     # For theme colors & typography\r └── vite.config.js\r ```",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.9",
+    "tailwindcss": "^4.2.2"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "vite": "^8.0.7"
+  }
+}
